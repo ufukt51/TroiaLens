@@ -22,6 +22,8 @@ Trace dosyasını (`.trace`, `.txt` veya `.log`) ana sayfaya sürükleyin ya da 
 ## Neler yapabilirsiniz?
 
 - **Özet:** Toplam süre, sorgu sayısı ve en uzun çağrı derinliği gibi temel göstergeler. Bulunan sorunlar önerilerle birlikte listelenir.
+  En çok zaman alanlar kartında sınıf, metot ve dialog sekmeleri vardır. Tabloda arama yapabilir, Metot sekmesinde
+  listeyi sınıfa ya da dialoga göre süzebilirsiniz.
 - **Çağrı ağacı:** Event, metot ve sınıf çağrılarını iç içe görürsünüz. Her satırda süre ve sorgu sayısı görünür.
   Ağacın kaç seviye açılacağını ↑ ve ↓ düğmeleriyle seçebilirsiniz. Ağaçta arama yapabilir, yalnızca SQL satırlarını
   ya da belirli bir süreyi aşan satırları gösterebilirsiniz. Satırdaki kopyala düğmesi ya da seçili satırda Ctrl+C, metodun
